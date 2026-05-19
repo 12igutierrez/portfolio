@@ -41,8 +41,8 @@ function translatePage(lang) {
 /* ── DOWNLOAD CV ────────────────────────────────────────── */
 document.getElementById('downloadCV').addEventListener('click', () => {
   const link = document.createElement('a');
-  link.href = 'CV_InigoGutierrez.pdf';
-  link.download = 'CV_InigoGutierrez.pdf';
+  link.href = 'CV_IñigoGutierrezLopez.pdf';
+  link.download = 'CV_IñigoGutierrezLopez.pdf';
   link.click();
 });
 
